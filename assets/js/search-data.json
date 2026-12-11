@@ -78,7 +78,7 @@
   },"11": {
     "doc": "CM4 Carrier",
     "title": "Daten",
-    "content": ". | Schaltplan | BOM | iBOM | JLCPCB fabrication &amp; stencil | JLCPCB Bom | JLCPCB Pick&amp;Place | . ",
+    "content": ". | Schaltplan | BOM | iBOM | STEP (3D) | JLCPCB fabrication &amp; stencil | JLCPCB Bom | JLCPCB Pick&amp;Place | . ",
     "url": "/#daten",
     
     "relUrl": "/#daten"
